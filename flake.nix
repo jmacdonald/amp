@@ -58,10 +58,10 @@
           src = pkgs.lib.cleanSource ./.;
 
           # Packages needed at runtime
-          buildInputs = with pkgs; [ git libxcb zlib ];
+          buildInputs = with pkgs; [ git libgit2 libxcb zlib ];
 
           # Packages needed during the build
-          nativeBuildInputs = with pkgs; [ git ];
+          nativeBuildInputs = with pkgs; [ git pkg-config ];
 
           # Make the build/check/install commands explicit so we can
           # provide the commit SHA for the splash screen
